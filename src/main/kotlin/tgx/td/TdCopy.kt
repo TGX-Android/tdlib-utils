@@ -573,6 +573,7 @@ fun Chat?.copyOf (): Chat? {
       this.hasProtectedContent,
       this.isTranslatable,
       this.isMarkedAsUnread,
+      this.isMarkedAsSpam,
       this.viewAsTopics,
       this.hasScheduledMessages,
       this.hasWelcomeMessages,

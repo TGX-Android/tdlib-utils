@@ -1104,11 +1104,13 @@ fun assertMessageSendingState_90c81bfe (): MessageSendingState? = null
 // ForumTopicHistory
 // HistoryPreview
 // MessageThreadHistory
+// Newsfeed
 // Notification
 // Other
 // Screenshot
 // Search
-fun assertMessageSource_cac7e80c (): MessageSource? = null
+// Story
+fun assertMessageSource_32174de8 (): MessageSource? = null
 
 // DirectMessages
 // Forum
@@ -1126,6 +1128,21 @@ fun assertNetworkStatisticsEntry_187c867b (): NetworkStatisticsEntry? = null
 // Other
 // WiFi
 fun assertNetworkType_6cd85444 (): NetworkType? = null
+
+// CopyMessageLink
+// HideChat
+// OpenChat
+// OpenInstantView
+// OpenLink
+// OpenMedia
+// OpenMessage
+// ShareMessage
+fun assertNewsfeedAction_2e35b377 (): NewsfeedAction? = null
+
+// InterestCategories
+// Message
+// MessageAlbum
+fun assertNewsfeedItem_5c834518 (): NewsfeedItem? = null
 
 // Calls
 // Mentions
@@ -1914,6 +1931,9 @@ fun assertTonWalletTransactionState_738e0461 (): TonWalletTransactionState? = nu
 // KeyChange
 // NftTransfer
 // OnRampDeposit
+// StakingDeposit
+// StakingWithdrawal
+// StakingWithdrawalRequest
 // TelegramGiftDelisting
 // TelegramGiftListing
 // TelegramGiftOfferAcceptance
@@ -1925,7 +1945,7 @@ fun assertTonWalletTransactionState_738e0461 (): TonWalletTransactionState? = nu
 // TelegramGiftSale
 // TelegramGiftTransfer
 // Transfer
-fun assertTonWalletTransactionType_e90318dd (): TonWalletTransactionType? = null
+fun assertTonWalletTransactionType_d75fe68c (): TonWalletTransactionType? = null
 
 // Address
 // User
@@ -1984,6 +2004,7 @@ fun assertTransactionDirection_1e845e35 (): TransactionDirection? = null
 // ChatHasProtectedContent
 // ChatHasScheduledMessages
 // ChatHasWelcomeMessages
+// ChatIsMarkedAsSpam
 // ChatIsMarkedAsUnread
 // ChatIsTranslatable
 // ChatJoinResult
@@ -2064,6 +2085,7 @@ fun assertTransactionDirection_1e845e35 (): TransactionDirection? = null
 // MessageSendSucceeded
 // MessageSuggestedPostInfo
 // MessageUnreadReactions
+// NewBotProfileWidgetQuery
 // NewBusinessCallbackQuery
 // NewBusinessMessage
 // NewCallSignalingData
@@ -2085,6 +2107,7 @@ fun assertTransactionDirection_1e845e35 (): TransactionDirection? = null
 // NewShippingQuery
 // NewWidgetCopyQuery
 // NewWidgetQuery
+// NewsfeedReadPosition
 // Notification
 // NotificationGroup
 // Option
@@ -2148,7 +2171,7 @@ fun assertTransactionDirection_1e845e35 (): TransactionDirection? = null
 // WebProxyCarrierClosed
 // WebProxyCarrierData
 // WebProxyCarrierOpened
-fun assertUpdate_fdfa812a (): Update? = null
+fun assertUpdate_4f00e05e (): Update? = null
 
 // Backdrop
 // Model

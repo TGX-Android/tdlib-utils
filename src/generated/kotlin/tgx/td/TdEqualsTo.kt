@@ -419,6 +419,7 @@ fun Gift?.equalsTo(other: Gift?): Boolean = this.safeEqualsTo(other) { b ->
       this.hasColors,
       this.isForBirthday,
       this.isPremium,
+      this.isNew,
       this.auctionInfo,
       this.nextSendDate,
       this.userLimits,
@@ -437,6 +438,7 @@ fun Gift?.equalsTo(other: Gift?): Boolean = this.safeEqualsTo(other) { b ->
   this.hasColors == b.hasColors &&
   this.isForBirthday == b.isForBirthday &&
   this.isPremium == b.isPremium &&
+  this.isNew == b.isNew &&
   this.nextSendDate == b.nextSendDate &&
   this.firstSendDate == b.firstSendDate &&
   this.lastSendDate == b.lastSendDate &&
