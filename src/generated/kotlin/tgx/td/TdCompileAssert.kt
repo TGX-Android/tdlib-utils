@@ -1130,14 +1130,13 @@ fun assertNetworkStatisticsEntry_187c867b (): NetworkStatisticsEntry? = null
 fun assertNetworkType_6cd85444 (): NetworkType? = null
 
 // CopyMessageLink
-// HideChat
 // OpenChat
 // OpenInstantView
 // OpenLink
 // OpenMedia
 // OpenMessage
 // ShareMessage
-fun assertNewsfeedAction_2e35b377 (): NewsfeedAction? = null
+fun assertNewsfeedAction_63f8eb42 (): NewsfeedAction? = null
 
 // InterestCategories
 // Message
@@ -2108,6 +2107,7 @@ fun assertTransactionDirection_1e845e35 (): TransactionDirection? = null
 // NewWidgetCopyQuery
 // NewWidgetQuery
 // NewsfeedReadPosition
+// NewsfeedSettings
 // Notification
 // NotificationGroup
 // Option
@@ -2132,6 +2132,7 @@ fun assertTransactionDirection_1e845e35 (): TransactionDirection? = null
 // ScopeNotificationSettings
 // SecretChat
 // ServiceNotification
+// SimBindingState
 // SpeechRecognitionInFile
 // SpeechRecognitionTrial
 // SpeedLimitNotification
@@ -2171,7 +2172,7 @@ fun assertTransactionDirection_1e845e35 (): TransactionDirection? = null
 // WebProxyCarrierClosed
 // WebProxyCarrierData
 // WebProxyCarrierOpened
-fun assertUpdate_4f00e05e (): Update? = null
+fun assertUpdate_8d555443 (): Update? = null
 
 // Backdrop
 // Model
